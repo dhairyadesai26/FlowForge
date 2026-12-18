@@ -9,11 +9,9 @@
 
 </p>
 
-### Build • Collaborate • Organize • Deliver
+Plan work on a shared board, assign tasks, and see updates as teammates move cards between columns.
 
-A modern, production-grade Kanban platform engineered for teams that move fast.
-
-Built with blazing-fast frontend tooling, scalable backend architecture, real-time synchronization, cloud media management, and enterprise-ready database infrastructure.
+[Open FlowForge](https://flow-forge-chi.vercel.app/)
 
 ---
 
@@ -41,11 +39,9 @@ Built with blazing-fast frontend tooling, scalable backend architecture, real-ti
 
 # 🌍 Overview
 
-FlowForge is a next-generation collaborative project management platform inspired by modern productivity systems.
+Each task keeps its assignee, status, and attachments together. Drag a card to another column as work progresses. Teammates viewing the board see the change in real time.
 
-Designed for engineering teams, startups, agencies, creators, and distributed organizations, it enables seamless task management with instant synchronization, cloud-based attachments, visual analytics, and scalable infrastructure.
-
-Users can create, organize, assign, update, and track tasks collaboratively while every change propagates instantly across connected clients.
+Use the analytics dashboard to review progress across the board.
 
 ---
 
