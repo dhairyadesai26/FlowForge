@@ -359,70 +359,33 @@ npm run dev
 ---
 
 ## Frontend Setup
-Create:
 
-
-```env
-.env
-```
-
-```env
-VITE_API_URL=
-
-VITE_SOCKET_URL=
-
-
-
-```
-
-
+Leave the backend running. Open a second terminal in the FlowForge repository root and install the frontend dependencies.
 
 ```bash
-
-
 cd frontend
-
-
 npm install
-
-
-
-npm run dev
-
-
-
 ```
 
+Create `frontend/.env` and set `VITE_API_URL` and `VITE_SOCKET_URL` for your backend. The local backend listens on port `5000` by default.
+
+Start the frontend from the same terminal and open the local URL that Vite prints.
+
+```bash
+npm run dev
+```
 
 ---
 
 # 🧪 Testing
 
+Run these commands from the `frontend` directory.
 
-### Unit Tests
-
-
-```bash
-
-npm run test
-
-
-```
-
-
-
-### E2E
-
-
-```bash
-
-
-npm run test:e2e
-
-
-```
-
-
+| Command | What it runs |
+| --- | --- |
+| `npm run test` | Unit tests with Vitest |
+| `npm run test:e2e` | End-to-end tests with Playwright |
+| `npm run lint` | Code checks with ESLint |
 
 ---
 
